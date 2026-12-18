@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>OpusClip • Local video studio</title>
+    <link rel="icon" href="/static/assets/icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/assets/geist.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/site.css" />
+    <link rel="stylesheet" href="/static/studio.css" />
+    <script src="/static/site.js" type="module"></script>
+    <script src="/static/studio.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <a class="announce" href="https://www.opus.pro/blog/opusclip-4-0">
+        OpusClip 4.0 is here.<span> Become a content powerhouse.</span>
+        <b>See what's new</b>
+        <svg width="14" height="14" viewBox="0 0 24 24">
+          <path d="M4 12h15m-6-6 6 6-6 6" />
+        </svg>
+      </a>
+      <div class="bar">
+        <button
+          class="hamburger"
+          aria-expanded="false"
+          aria-label="Menu"
+          aria-controls="nav"
+        >
+          <i></i>
+        </button>
+        <a class="logo" href="/new"
+          ><img
+            width="120"
+            height="28"
+            alt="OpusClip"
+            src="/static/assets/logo.svg"
+        /></a>
+        <nav id="nav">
+          <a href="https://www.opus.pro/pricing">Pricing</a>
+          <a href="https://www.opus.pro/business">For business</a>
+          <a href="https://producer.opus.pro/"
+            >AI Producer <small>New</small></a
+          >
+        </nav>
+        <a
+          class="signin"
+          href="https://clip.opus.pro/dashboard"
+          title="Open the official OpusClip dashboard"
+          >Sign in</a
+        >
+        <a
+          class="signup"
+          href="https://clip.opus.pro/dashboard"
+          title="Continue on OpusClip"
+          >Sign up - It’s FREE</a
+        >
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="copy">
+            <p class="eyebrow">#1 AI editing and video clipping tool</p>
+            <h1>
+              Turn any footage into<br /><span id="phrase">10 viral clips</span>
+              <span class="faster">10x faster</span>
+            </h1>
+            <p class="intro">
+              Paste a link or drop a raw take. OpusClip clips, edits and
+              publishes them to all social platforms in one click.
+            </p>
+            <form class="source">
+              <div class="field">
+                <button
+                  class="upload"
+                  type="button"
+                  aria-label="Upload a file"
+                  title="Upload a file"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M8.5 12h7M12 8.5v7" />
+                  </svg>
+                </button>
+                <input
+                  aria-label="Video link"
+                  type="url"
+                  placeholder="Drop a video link or upload a file"
+                  autocomplete="off"
+                />
+              </div>
+              <button class="get" type="submit">Get free clips</button>
+              <span>or</span>
+              <button type="button" class="edit">Auto-edit</button>
+            </form>
+          </div>
+          <div class="film">
+            <video
+              muted
+              loop
+              playsinline
+              aria-label="OpusClip product walkthrough"
+            ></video>
+          </div>
+          <div class="chapters" aria-label="Video chapters">
+            <button data-time="0" aria-pressed="true">Short clips</button>
+            <button data-time="7.2">Full edits</button>
+            <button data-time="16.2">
+              <span>Scheduled posts</span><span>Schedule</span>
+            </button>
+            <button data-time="20.3">
+              <span>On brand videos</span><span>On brand</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="customers">
+        <h2>Used by 20M+ creators and businesses</h2>
+        <div class="marquee">
+          <div id="people"></div>
+          <div id="brands"></div>
+        </div>
+      </section>
+      <section class="reel pin">
+        <div>
+          <p class="eyebrow">◎ &nbsp;Video marketing in action</p>
+          <h2>Your customers are scrolling.<br />Be what they stop for</h2>
+          <div class="carousel"></div>
+          <div class="arrows">
+            <button aria-label="Previous example">‹</button
+            ><button aria-label="Next example">›</button>
+          </div>
+        </div>
+      </section>
+      <section class="quote">
+        <div>
+          <img
+            loading="lazy"
+            alt=""
+            src="https://public.cdn.opus.pro/assets/homepage/quotes-lewis-howes-avatar.webp"
+          />
+          <p>Lewis Howes<span>Host of The School of Greatness</span></p>
+        </div>
+        <blockquote>
+          It used to take days to create clips.<br />Now it takes us minutes<br />to
+          create them.
+        </blockquote>
+        <button class="start">Start for free</button>
+      </section>
+      <section class="workflow pin">
+        <div class="wrap">
+          <p class="eyebrow">◌ &nbsp;Your video workflow</p>
+          <h2>
+            Hit <i class="record"></i> record.<br />OpusClip takes it to
+            <i class="check">✓</i> posted
+          </h2>
+          <div class="steps">
+            <div>
+              <div class="stepList"></div>
+              <button class="start">Start for free</button>
+            </div>
+            <div class="stepFilms"></div>
+          </div>
+        </div>
+      </section>
+      <section class="quote">
+        <div>
+          <img
+            loading="lazy"
+            alt=""
+            src="https://public.cdn.opus.pro/assets/homepage/quotes-zach-justice-avatar.webp"
+          />
+          <p>Zach Justice<span>Creator, actor and comedian</span></p>
+        </div>
+        <blockquote>
+          I used to pay an agency $50K a month for clips.<br />Now OpusClip
+          clips and posts them for me:<br />10.8M views in 30 days.
+        </blockquote>
+        <button class="start">Start for free</button>
+      </section>
+      <section class="wrap block">
+        <p class="eyebrow">✧ &nbsp;AI editor</p>
+        <h2>AI that edits with you, not just for you</h2>
+        <p>
+          Take full editing control, or let our AI take over. Either way, it’s
+          effortless.
+        </p>
+        <div id="editor">
+          <canvas aria-label="Video editor demonstration"></canvas>
+        </div>
+      </section>
+      <section class="wrap block">
+        <p class="eyebrow">♧ &nbsp;OpusClip for teams</p>
+        <h2>
+          Scale your creative output and<br />business without scaling overhead
+        </h2>
+        <p>
+          Every business is becoming video-first. OpusClip helps your brand stay
+          top of mind.
+        </p>
+        <div id="teams"></div>
+      </section>
+      <section class="block">
+        <h2>A partner to your growth</h2>
+        <p>
+          The only AI editor that actually drives growth. Just ask millions of
+          creators and brands.
+        </p>
+        <div class="reviewTabs">
+          <button aria-pressed="true">From top creators</button
+          ><button>User growth chart</button>
+        </div>
+        <div class="marquee"><div id="reviews"></div></div>
+      </section>
+      <section id="faq" class="block"><h2>Got questions?</h2></section>
+      <section class="wrap cta">
+        <video
+          data-src="https://public.cdn.opus.pro/assets/cta-bg-video.mp4"
+          muted
+          loop
+          playsinline
+        ></video>
+        <h2>Get started with OpusClip</h2>
+      </section>
+    </main>
+    <footer class="wrap">
+      <div id="links"></div>
+      <div class="credits">
+        Independent local recreation. OpusClip and its promotional materials
+        belong to OpusClip Inc.
+        <a href="https://www.opus.pro/new?_stsgnoredir=1">Official website ↗</a>
+      </div>
+    </footer>
+    <input type="file" accept="video/*,.mkv,.mov" hidden id="picker" />
+    <dialog aria-labelledby="studioTitle">
+      <div class="dialogHeader">
+        <span>Local studio</span
+        ><button aria-label="Close" id="close">×</button>
+      </div>
+      <h2 id="studioTitle"></h2>
+      <div id="studio"></div>
+    </dialog>
+    <div id="drop" hidden>Drop your video to get started</div>
+  </body>
+</html>

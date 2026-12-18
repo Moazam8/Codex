@@ -1,0 +1,5 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+numpy==2.3.5
+sherpa-onnx==2.0.4
+yt-dlp[default]>=2026.03.17
