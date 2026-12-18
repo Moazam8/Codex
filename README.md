@@ -2,7 +2,15 @@
 
 An independent recreation of the [OpusClip landing page](https://www.opus.pro/new?_stsgnoredir=1) with a working single-user video editor. The interface includes both observed desktop layouts, mobile navigation, a chapter-controlled demo, interactive examples and FAQs.
 
-## Run it
+## Windows 10 and 11 (x64)
+
+1. Extract the complete ZIP to a permanent folder with a short path, such as `C:\VideoStudio`. If you cloned this repository, use the existing checkout.
+2. Double-click **Start Video Studio.cmd**. The portable edition includes the runtime and English caption model. The smaller source download uses PowerShell on first launch to fetch Python, then downloads the rest of the tools into the app folder. Keep the window open until setup finishes.
+3. The launcher creates **Local Video Studio** on your desktop and opens the editor in your default browser. Keep the console open while editing. Use Ctrl+C to stop it after saving your exports.
+
+The launcher looks for a free local port starting at 3000 and prints the address. If Windows prevents shortcut creation, use the same command file to reopen the app. Keep the folder in place so the shortcut works. The preview videos and link imports need internet access. Local uploads, clipping, captions and exports work offline once the runtime is installed.
+
+## Run with your existing Python and FFmpeg
 
 Use Python 3.12 and an [FFmpeg](https://ffmpeg.org/download.html) installation with `ffprobe`, `libx264`, AAC and the `subtitles` filter on your PATH. For YouTube imports, install a current Node.js LTS runtime too.
 
